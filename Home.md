@@ -1,5 +1,5 @@
 # Install python on your computer
-To install python and all the necessary scientific infrastructure (mainly numpy, scipy, pandas, scikit-learn packages together with ipython and ipython notebook extensions) please install Anaconda package [here](https://www.continuum.io/downloads). You should select your operating system, python 3. 64 bit version is recommended, if it is supported by your CPU and OS.
+This is not needed to pass the course - all tasks can be completed online. However if you wish to install python and all the necessary scientific infrastructure (mainly numpy, scipy, pandas, scikit-learn packages together with ipython and ipython notebook extensions) on your own computer, the easiest way to do that is to install Anaconda package [here](https://www.continuum.io/downloads). You should select your operating system, python 3. 64 bit version is recommended, if it is supported by your CPU and OS.
 
 # Additional information sources
 ## Tutorials
